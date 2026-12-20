@@ -62,5 +62,6 @@
       "source-map-js@>=1.0.0 <1.2.2": "^1.2.2",
       "http-cache-semantics@<=4.2.0": "^4.3.0"
     }
-  }
+  },
+  "packageManager": "pnpm@10.34.6"
 }
